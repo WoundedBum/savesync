@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaveSync privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">‹ SaveSync</a></p>
+<h1>Privacy policy</h1>
+<p class="muted">Last updated 2 December 2026</p>
+
+<p>SaveSync is an Android app that backs up and syncs RetroArch game saves between your own handhelds using your own Google Drive. It has no server of its own. Nobody but you, and Google as your Drive provider, receives your data.</p>
+
+<h2>What SaveSync reads on your handheld</h2>
+<ul>
+<li><b>RetroArch's files:</b> its settings file, save files, save states and their screenshots, playlists, play-time logs, and the ROM files your saves belong to. ROMs are only read to work out a checksum that identifies the game; ROMs are never uploaded.</li>
+<li><b>When RetroArch was open</b> (Android's usage access), to measure play sessions. Only RetroArch's own usage is looked at.</li>
+<li><b>Whether RetroArch has a game loaded</b>, by asking RetroArch on the handheld itself (localhost). Nothing leaves the handheld.</li>
+</ul>
+
+<h2>What SaveSync stores in your Google Drive</h2>
+<ul>
+<li>Copies of your save files and save states, in a folder called <code>SaveSync</code>.</li>
+<li>With each file: the game's name and ROM checksum, the handheld's name and a random handheld ID, when it was saved, and how long you played.</li>
+</ul>
+<p>SaveSync uses Google's <code>drive.file</code> permission. That means it can only see and change files it created itself. It cannot read anything else in your Drive.</p>
+
+<h2>What SaveSync keeps on your handheld</h2>
+<p>A small record of what it last synced, an activity log, and backups of saves it replaced. These stay in the app's private storage and are removed if you uninstall the app.</p>
+
+<h2>What SaveSync does not do</h2>
+<ul>
+<li>No analytics, tracking, advertising or crash reporting services.</li>
+<li>No accounts other than your own Google sign-in.</li>
+<li>No selling or sharing of data with anyone.</li>
+<li>Data from Google APIs is used only to provide SaveSync's sync features to you, in line with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</li>
+</ul>
+
+<h2>Removing your data</h2>
+<ul>
+<li>Delete the <code>SaveSync</code> folder in Google Drive to remove everything uploaded.</li>
+<li>Remove SaveSync's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Uninstall the app to remove its records and backups from the handheld.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:odge.taylor@gmail.com">odge.taylor@gmail.com</a></p>
+</main>
+</body>
+</html>
